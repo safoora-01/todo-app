@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="day21.js" defer></script>
+</head>
+<body>
+
+  <main class="app">
+    <h1>My To-Do List</h1>
+    <p class="subtitle">Plan your day. Finish your tasks.</p>
+
+    <form id="todoForm" class="todo-form" novalidate>
+      <label for="todoInput" class="visually-hidden">New task</label>
+      <input type="text" id="todoInput" placeholder="What do you need to do?" maxlength="100" autocomplete="off">
+      <button type="submit" class="btn btn-primary">Add</button>
+    </form>
+
+    <p id="messageText" class="message"></p>
+
+    <div class="filters">
+      <button type="button" class="filter-btn active" data-filter="all">All</button>
+      <button type="button" class="filter-btn" data-filter="active">Active</button>
+      <button type="button" class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+
+    <ul id="todoList" class="todo-list"></ul>
+
+    <p id="emptyText" class="empty hidden"></p>
+
+    <div class="footer-row">
+      <span id="counter">0 tasks left</span>
+      <button type="button" id="clearBtn" class="btn btn-light">Clear completed</button>
+    </div>
+  </main>
+
+</body>
+</html>
